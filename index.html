@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Meu Sistema</title>
+    <script src="./script.js"></script>
+
+    <style>
+      body {
+        background-color: #3fbba3;
+      }
+
+      .container_login {
+        width: 40%;
+        background-color: white;
+        margin: 80px auto;
+        border-radius: 8px;
+        padding: 20px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+      }
+
+      .input {
+        height: 54px;
+        width: 100%;
+        box-sizing: border-box;
+        padding-left: 10px;
+      }
+
+      .button_login {
+        width: 100px;
+        height: 44px;
+        border-radius: 8px;
+        color: white;
+        background-color: #0b847a;
+        border: none;
+        cursor: pointer;
+      }
+
+      .button_login:hover {
+        background-color: #10c4b5;
+      }
+
+      .container_checkbox {
+        align-self: flex-start;
+      }
+
+      .input_container {
+        width: 100%;
+        margin-bottom: 20px;
+      }
+
+      p {
+        margin: 0;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container_login">
+      <h1>Login</h1>
+
+      <div class="input_container">
+        <input id="email" class="input" placeholder="Email" />
+        <p id="error_email"></p>
+      </div>
+
+      <input id="senha" type="password" class="input" placeholder="Senha" />
+
+      <div class="container_checkbox">
+        <label for="exibir_senha " onclick="exibirSenha()"
+          ><input type="checkbox" id="exibir_senha" />Exibir Senha</label
+        >
+      </div>
+
+      <button class="button_login" onclick="realizarLogin()">Entrar</button>
+
+      <p>Ainda não tem conta? <a href="">Cria agora!</a></p>
+    </div>
+  </body>
+</html>
